@@ -1,0 +1,80 @@
+Feature,Importance
+Pkt Len Max,0.42185596
+Pkt Size Avg,0.22534707
+Init Bwd Win Byts,0.066542216
+SYN Flag Cnt,0.052509077
+Subflow Bwd Pkts,0.03378713
+Pkt Len Var,0.028697856
+Bwd IAT Max,0.021240253
+Fwd Pkt Len Mean,0.017326599
+Tot Bwd Pkts,0.01665343
+Pkt Len Std,0.014378929
+Bwd IAT Mean,0.0139528895
+Dst Port,0.008760406
+Bwd IAT Tot,0.00850817
+Bwd Header Len,0.008094575
+Pkt Len Min,0.0078114737
+Fwd IAT Tot,0.0048532574
+Fwd Pkt Len Max,0.0047261044
+Active Std,0.004122734
+Idle Mean,0.0032321587
+Flow IAT Min,0.0032254802
+Bwd IAT Std,0.0032132266
+Fwd Header Len,0.0022951814
+ACK Flag Cnt,0.0022151452
+TotLen Fwd Pkts,0.0018600643
+Subflow Bwd Byts,0.001750738
+Fwd Act Data Pkts,0.0017092286
+Fwd IAT Max,0.0014849163
+RST Flag Cnt,0.0014116995
+Tot Fwd Pkts,0.0013956169
+Bwd Pkts/s,0.0012441872
+Protocol,0.0012401675
+Bwd IAT Min,0.0011329849
+Pkt Len Mean,0.0009984745
+TotLen Bwd Pkts,0.0008798245
+Fwd IAT Min,0.00076960144
+FIN Flag Cnt,0.00075897144
+Fwd Pkt Len Std,0.0007508175
+Bwd Pkt Len Std,0.00071688415
+Idle Max,0.0005825706
+Bwd Pkt Len Min,0.0005796245
+Active Min,0.00054196676
+Idle Min,0.00051455724
+Src Port,0.0005104833
+Bwd PSH Flags,0.00051028753
+Bwd Pkt Len Max,0.0004970169
+Flow Byts/s,0.00046862112
+Flow Duration,0.00046622028
+Flow IAT Mean,0.00039559588
+Fwd Pkts/s,0.0003784704
+Down/Up Ratio,0.0003641111
+Flow IAT Max,0.00036098485
+Bwd Pkt Len Mean,0.00028396817
+Flow Pkts/s,0.0002680541
+Bwd Seg Size Avg,0.00025238798
+Active Mean,0.0002458328
+Fwd IAT Mean,0.00023466688
+Fwd Pkt Len Min,0.00020036423
+Fwd Seg Size Avg,0.00019696898
+Subflow Fwd Pkts,0.00016631102
+Flow IAT Std,0.00015836439
+Idle Std,0.000116469215
+Subflow Fwd Byts,8.953337e-05
+Fwd IAT Std,8.374295e-05
+Active Max,7.930035e-05
+Fwd URG Flags,0.0
+Bwd URG Flags,0.0
+Fwd PSH Flags,0.0
+Bwd Blk Rate Avg,0.0
+Bwd Pkts/b Avg,0.0
+ECE Flag Cnt,0.0
+CWE Flag Count,0.0
+PSH Flag Cnt,0.0
+URG Flag Cnt,0.0
+Bwd Byts/b Avg,0.0
+Fwd Blk Rate Avg,0.0
+Fwd Pkts/b Avg,0.0
+Fwd Byts/b Avg,0.0
+Fwd Seg Size Min,0.0
+Init Fwd Win Byts,0.0
